@@ -1,0 +1,21 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\Erick\Desktop\Estudo\Machine Learning\projeto 1> py -m poetry new projeto-ml
+INFORMAÇÕES: não foi possível localizar arquivos para o(s) padrão(ões) especificado(s).
+Created package projeto_ml in projeto-ml
+PS C:\Users\Erick\Desktop\Estudo\Machine Learning\projeto 1> cd .\projeto-ml
+PS C:\Users\Erick\Desktop\Estudo\Machine Learning\projeto 1\projeto-ml> py -m poetry install
+Creating virtualenv projeto-ml in C:\Users\Erick\Desktop\Estudo\Machine Learning\projeto 1\projeto-ml\.venv
+Updating dependencies
+Resolving dependencies... (0.3s)
+
+Writing lock file
+
+Installing the current project: projeto-ml (0.1.0)
+
+PS C:\Users\Erick\Desktop\Estudo\Machine Learning\projeto 1\projeto-ml> py -m poetry add pandas scikit-learn streamlit matplotlib
+
+
+para o strealit gerar o site, carrega o env no terminal com py -m poetry shell 
+ai roda py -m poetry run streamlit run app.py
